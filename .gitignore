@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# Local datasets, generated predictions, and benchmark outputs can be large.
+data/
+runs/
+tools/
+external/
+papers/
+
+# Secrets and local environment.
+.env
+.env.*
+*.key
+*.pem
+
+# Build outputs.
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,23 @@
+planner:
+  provider: openai
+  # Uses AMPLIFIER_MODEL when set; NVIDIA endpoint example:
+  # openai/openai/gpt-5.4
+  model: gpt-5-mini
+  temperature: 0.0
+
+editor:
+  provider: gemini
+  # Paper baseline calls Nano Banana Pro "Gemini 3 Image Preview"; override if
+  # your API account exposes a different public model id.
+  model: gemini-3-pro-image-preview
+
+benchmark:
+  turns_per_session: 3
+  official_sessions: 96
+  native_resolution_pixels: 11800000
+  metrics:
+    - psnr_om
+    - ssim_om
+    - lpips_om
+    - if
+    - ic

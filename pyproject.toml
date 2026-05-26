@@ -1,0 +1,30 @@
+[project]
+name = "agentbanana"
+version = "0.1.0"
+description = "Agent Banana reproduction framework for image editing, dense vision, ImgEdit, and SWE-bench Multimodal experiments."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "Pillow",
+  "scikit-image",
+  "PyYAML",
+  "openai",
+  "google-genai",
+  "huggingface-hub",
+  "datasets",
+  "requests",
+  "tqdm",
+  "pyarrow",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+]
+
+[project.scripts]
+agentbanana = "agent_banana_repro.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
